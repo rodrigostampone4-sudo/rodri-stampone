@@ -17,7 +17,7 @@ docs/     Documentación técnica
 
 ## Desarrollo local
 
-Requiere Node.js 22.12 o posterior (anterior a 25) y npm.
+Requiere Node.js 22.23.4 o posterior (anterior a 25) y npm.
 
 Para ejecutar la landing:
 
