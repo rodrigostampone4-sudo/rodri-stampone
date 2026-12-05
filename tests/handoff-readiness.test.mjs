@@ -155,7 +155,7 @@ test('runtime versions and owner-dependent Studio URL are explicit', () => {
   for (const packageText of [rootPackage, studioPackage]) {
     const packageJson = JSON.parse(packageText);
     assert.equal(packageJson.packageManager, 'npm@10.9.8');
-    assert.equal(packageJson.engines.node, '>=22.12 <25');
+    assert.equal(packageJson.engines.node, '>=22.23.4 <25');
   }
 
   assert.match(studioLandingUrl, /import\.meta\.env\.SANITY_STUDIO_LANDING_URL/);
